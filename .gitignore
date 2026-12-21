@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+tmp/
+batch-cache/
+.env
+.env.*
+*.local.json
+.shopping-research-cn/
+.codex/
+

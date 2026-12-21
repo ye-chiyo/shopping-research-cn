@@ -1,0 +1,4 @@
+interface:
+  display_name: "国内商品选购 · 项目版"
+  short_description: "按个人偏好调查主流商品、使用反馈与当地报价，给出排名和购买建议"
+  default_prompt: "使用 $shopping-research-cn 帮我挑商品。先明确关键需求，再核对型号、性能、商品使用反馈和购买价格，给出排名与改选条件。"
